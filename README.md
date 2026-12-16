@@ -1,2 +1,5 @@
-# codename_deadlight
+# Codename: Deadlight
+
+Template for an horror game
+
 
